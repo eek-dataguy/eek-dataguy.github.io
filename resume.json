@@ -1,0 +1,280 @@
+{
+  "header": {
+    "name": "E EK",
+    "role": "Data Scientist & Data Engineer",
+    "location": "Phnom Penh, Cambodia",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/eek-dataguy" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/in/eek150503" },
+      { "label": "Website", "url": "https://eek-dataguy.github.io" }
+    ]
+  },
+  "summary": "Data Scientist with a strong foundation in analytics and data engineering. Experienced in building scalable data pipelines, developing models, and transforming complex data into actionable insights across diverse domains. Passionate about solving problems with data and driving impact through intelligent solutions.",
+  "skills": [
+{
+        "category": "Data Science",
+        "items": [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "Exploratory Data Analysis (EDA)",
+            "Data Visualization",
+            "Statistical Analysis",
+            "Machine Learning (Supervised, Unsupervised)",
+            "Model Evaluation"
+        ]
+        }
+        ,
+        {
+  "category": "Data Analytics",
+  "items": [
+    "SQL (Joins, Window Functions)",
+    "Exploratory Data Analysis (EDA)",
+    "Data Cleaning & Preparation",
+    "Data Visualization",
+    "Dashboarding & Reporting (Power BI, Tableau)",
+    "Descriptive Statistics",
+    "Trend & Cohort Analysis",
+    "Business Metrics & KPIs"
+  ]
+},
+
+    {
+    "category": "Data Engineering",
+    "items": [
+        "Python",
+        "SQL",
+        "ETL / ELT Pipelines",
+        "Data Modeling",
+        "Data Warehousing",
+        "Airflow",
+        "Apache Spark",
+        "Kafka",
+        "Batch & Streaming Processing"
+    ]
+    },
+    { "category": "Backend", "items": ["Javascript", "Express.js", "REST API", "Queues", "Events"] },
+    { "category": "Frontend", "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"] },
+    { "category": "Database", "items": ["MySQL", "MS SQL Server", "Oracle", "MongoDB"] },
+    { "category": "Infrastructure", "items": ["Docker", "CI/CD", "Linux"] }
+  ],
+  "experience": [
+     {
+      "title": "Full Stack Developer",
+      "type": "Self-employed",
+      "company": "Camformant",
+      "location": "Phnom Penh, Cambodia",
+      "start": "2022-10",
+      "end": "2023-03",
+      "highlights": [
+            "Designed and developed Camformant, a job discovery platform connecting users with employment opportunities, schools, and scholarships",
+            "Built a full-stack web application using Next.js for the frontend and Express.js for backend APIs",
+            "Implemented job search, job application workflows, and user account management",
+            "Designed and managed MongoDB schemas for jobs, users, schools, and scholarship data",
+            "Integrated RESTful APIs for data retrieval, filtering, and pagination",
+            "Focused on responsive UI, performance optimization, and SEO-friendly pages",
+            "Deployed and maintained the application in a production environment"
+]
+    },
+    {
+      "title": "Data Engineer",
+      "type": "Full-time",
+      "company": "Cellcard",
+      "location": "Phnom Penh, Cambodia",
+      "start": "2023-05-02",
+      "end": "2024-04-30",
+      "highlights": [
+        "Design and build ETL processes to extract data from various sources, transform it to meet business needs, and load it into the target systems.",
+        "Develop and maintain data models for optimal storage, retrieval, and analytics, ensuring alignment with business requirements.",
+        "Integrate data from diverse sources, both internal and external, ensuring seamless connectivity across the organization’s systems.",
+        "Maintain comprehensive documentation of data processes, architectures, and configurations for reference and future development.",
+        "Plan and create scalable and efficient data architectures, including databases, data lakes, and processing systems."
+      ]
+    },
+    {
+      "title": "Data Analytics Specialist",
+      "type": "Full-time",
+      "company": "ABA Bank",
+      "location": "Phnom Penh, Cambodia",
+      "start": "2024-05-02",
+      "end": "Present",
+      "highlights": [
+        "Perform comprehensive data analysis specifically for AML and Compliance",
+        "Develop, maintain, implement and validate models / scenarios / alert triggering rules.",
+        "Document analysis and models / alert triggering rules.",
+        "Design and implement controls to ensure correct execution of models / alert triggering rules.",
+        "Automate analysis, reports, and standard analytics",
+        "Aid and / or contribute to data management and data sourcing projects.",
+        "Assist implementation of deliverables, including implementation testing and acceptance."
+      ]
+    }
+  ],
+  "projects": [
+    "Warehouse Management System — Laravel 12, Inertia, React, multi-warehouse stock control",
+    "Dynamic Laravel Plugin System — runtime enable/disable, provider auto-registration",
+    "Infrastructure Migration — NGINX to Caddy with simplified secure configuration"
+  ],
+  "certificates": [
+    {
+      "title": "Data Scientist: Analytics Career Path",
+      "provider": "CodeCademy",
+      "issue_date": "2026-02",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://www.codecademy.com/profiles/EEK1505/certificates/7dec503730a448c8b22bb251ada403f3",
+      "skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "Data Cleaning",
+            "Hypothesis Testing",
+            "Statistics",
+            "Data Visualization",
+            "Tableau",
+            "Excel"
+        ]
+    },
+    {
+      "title": "AI Engineer for Data Science Associate",
+      "provider": "DataCamp",
+      "issue_date": "2026-01",
+      "expiry_date": "2028-01",
+      "credential_id": null,
+      "verification_url": "https://www.datacamp.com/certificate/AEDS0012910033360",
+      "skills":  [
+            "Python",
+            "Scikit-learn",
+            "Feature Engineering",
+            "Supervised Learning",
+            "Model Evaluation",
+            "Data Pipelines",
+            "AI for Data Science"
+            ]
+    },
+    {
+      "title": "Meta Data Analyst Professional Certificate",
+      "provider": "Coursera",
+      "issue_date": "2025-12",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://www.credly.com/badges/f3c4a0d7-6399-43b1-b858-13bfa545990a/linked_in_profile",
+      "skills": [
+        "Data Analytics",
+        "Generative AI in Data Analytics",
+        "Pandas",
+        "Python Programming",
+        "SQL"
+        ]
+
+    },
+    {
+      "title": "SQL Associate",
+      "provider": "DataCamp",
+      "issue_date": "2025-10",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://www.datacamp.com/certificate/SQA0018038626490",
+      "skills": [
+        "Data Management",
+        "Exploratory Data Analysis"
+        ]
+
+    },
+    {
+      "title": "Data Engineer Associate",
+      "provider": "DataCamp",
+      "issue_date": "2025-10",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://www.datacamp.com/certificate/DEA0019729955638",
+      "skills": [
+        "Data Management",
+        "Exploratory Data Analysis"
+        ]
+
+    },
+    {
+      "title": "Data Analyst Associate",
+      "provider": "DataCamp",
+      "issue_date": "2025-10",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://www.datacamp.com/certificate/DAA0014600756123",
+      "skills": [
+        "Data Management",
+        "Exploratory Data Analysis",
+        "Statistics Experimentation",
+        "Communicating and Visualizing"
+        ]
+
+    },
+     {
+      "title": "Python Data Science: Data Prep & EDA",
+      "provider": "Udemy",
+      "issue_date": "2024-06",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://ude.my/UC-7030da83-207d-4713-b779-0dc4f878f699",
+      "skills": [
+        "EDA",
+        "Data Modeling"
+        ]
+
+    }
+    ,
+     {
+      "title": "SQL (Advanced) Certificate",
+      "provider": "HackerRank",
+      "issue_date": "2023-06",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://www.hackerrank.com/certificates/246b872bc97a",
+      "skills": [
+        "SQL"
+        ]
+
+    },
+     {
+      "title": "MySQL",
+      "provider": "Udemy",
+      "issue_date": "2022-08",
+      "expiry_date": null,
+      "credential_id": null,
+      "verification_url": "https://ude.my/UC-999448fb-2e28-4808-becd-143847ff27d0",
+      "skills": [
+        "MySQL"
+        ]
+
+    }
+  ],
+  "open_source": [
+    { "name": "ffrs", "desc": "ffmpeg but with plain English", "url": "https://example.com" },
+    { "name": "escpos-printer-server", "desc": "ESC/POS printer server built with PHP", "url": "https://example.com" },
+    { "name": "mylibsqladmin", "desc": "Modern libSQL database management", "url": "https://example.com" }
+  ],
+  "education": [
+  {
+    "degree": "Bachelor of Science in Software Engineering",
+    "institution": "BELTEI International University",
+    "location": "Phnom Penh, Cambodia",
+    "start": "2022",
+    "end": "2025",
+    "details": [
+      "Focused on software engineering, databases, and data analysis",
+      "Completed final-year project on web-based Puplic Purse System"
+    ]
+  },
+  {
+    "degree": "Full Stack Web Development Bootcamp 2.0",
+    "institution": "SabaiCode X Cellcard",
+    "location": "Phnom Penh, Cambodia",
+    "start": "2022-09",
+    "end": "2023-04",
+    "details": [
+      "Focused on Frontend and Backend web development with modern tools and frameworks",
+      "Completed a Camformant project"
+    ]
+  }
+],
+  "languages": ["Khmer (Native)", "English (Professional Working Proficiency)"]
+}
